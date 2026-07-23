@@ -17,6 +17,7 @@ Machine-Learning-Mini-Projects/
 ├── cnn_dog_cat_classifier/
 ├── cancer_prediction.ipynb
 └── README.md
+
 📌 Projects
 1. 🏠 House Price Prediction
 Predict house prices using Machine Learning regression algorithms.
@@ -186,6 +187,7 @@ Hyperparameter tuning
 API integration
 CI/CD pipeline
 👨‍💻 Author
+
 vaitheki N
 
 Computer Science Engineer | AI & Machine Learning Enthusiast
